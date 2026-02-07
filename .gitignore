@@ -1,1 +1,11 @@
 node_modules
+
+# Frontend build artifacts
+/dist/
+
+# Tauri / Rust build artifacts
+/src-tauri/target/
+
+# Runtime / local data
+/src-tauri/*.db
+/src-tauri/*.db-*
